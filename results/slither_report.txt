@@ -1,16 +1,37 @@
+'npx hardhat clean' running (wd: /home/claude/strive/contracts)
+'npx hardhat clean --global' running (wd: /home/claude/strive/contracts)
+'npx hardhat compile --force' running (wd: /home/claude/strive/contracts)
+INFO:Detectors:
+Detector: unused-return
+SupportFundVault._verifyEngagement(uint32,bytes32,uint16,SupportFundVault.EngagementClaim) (contracts/SupportFundVault.sol#147-152) ignores return value by (signer,err,None) = ECDSA.tryRecoverCalldata(digest,c.signature) (contracts/SupportFundVault.sol#150)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#unused-return
 INFO:Detectors:
 Detector: timestamp
-InterventionRegistry.updateStatus(uint256,InterventionRegistry.Status,bytes32) (contracts/InterventionRegistry.sol#64-71) uses timestamp for comparisons
+InterventionRegistry._log(bytes32,bytes32,uint32) (contracts/InterventionRegistry.sol#53-59) uses timestamp for comparisons
 	Dangerous comparisons:
-	- require(bool,string)(it.status != Status.Completed && it.status != Status.Declined,closed) (contracts/InterventionRegistry.sol#67)
-SupportFundVault.requestAward(uint32,bytes32,uint16,uint16,bytes32) (contracts/SupportFundVault.sol#98-120) uses timestamp for comparisons
+	- require(bool,string)(snapshotId < snapshots.length,unknown snapshot) (contracts/InterventionRegistry.sol#54)
+InterventionRegistry.updateStatus(uint256,InterventionRegistry.Status,bytes32) (contracts/InterventionRegistry.sol#62-70) uses timestamp for comparisons
 	Dangerous comparisons:
-	- last != 0 && block.timestamp < last + p.cooldown (contracts/SupportFundVault.sol#107)
-SupportFundVault.approve(uint256) (contracts/SupportFundVault.sol#123-131) uses timestamp for comparisons
+	- require(bool,string)(it.status != Status.Completed && it.status != Status.Declined,closed) (contracts/InterventionRegistry.sol#65)
+	- require(bool,string)(status > it.status || (it.status == Status.Escalated && status != Status.Planned && status != Status.Escalated),invalid transition) (contracts/InterventionRegistry.sol#67)
+SupportFundVault.requestAward(uint32,bytes32,SupportFundVault.RiskClaim,SupportFundVault.EngagementClaim,bytes32) (contracts/SupportFundVault.sol#116-139) uses timestamp for comparisons
 	Dangerous comparisons:
-	- require(bool,string)(r.state == ReqState.Pending,not pending) (contracts/SupportFundVault.sol#125)
-SupportFundVault.reject(uint256,bytes32) (contracts/SupportFundVault.sol#132-139) uses timestamp for comparisons
+	- last != 0 && block.timestamp < last + p.cooldown (contracts/SupportFundVault.sol#126)
+SupportFundVault._verifyRisk(bytes32,SupportFundVault.RiskClaim) (contracts/SupportFundVault.sol#141-146) uses timestamp for comparisons
 	Dangerous comparisons:
-	- require(bool,string)(r.state == ReqState.Pending,not pending) (contracts/SupportFundVault.sol#134)
+	- block.timestamp > anchoredAt + maxSnapshotAge (contracts/SupportFundVault.sol#143)
+SupportFundVault._verifyEngagement(uint32,bytes32,uint16,SupportFundVault.EngagementClaim) (contracts/SupportFundVault.sol#147-152) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp > c.expiry (contracts/SupportFundVault.sol#148)
+SupportFundVault.approve(uint256) (contracts/SupportFundVault.sol#155-165) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(r.state == ReqState.Pending,not pending) (contracts/SupportFundVault.sol#157)
+SupportFundVault.reject(uint256,bytes32) (contracts/SupportFundVault.sol#171-179) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(r.state == ReqState.Pending,not pending) (contracts/SupportFundVault.sol#173)
 Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
-INFO:Slither:. analyzed (28 contracts with 102 detectors), 4 result(s) found
+INFO:Detectors:
+Detector: missing-inheritance
+InterventionRegistry (contracts/InterventionRegistry.sol#11-87) should inherit from ISnapshotRegistry (contracts/SupportFundVault.sol#12)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-inheritance
+INFO:Slither:. analyzed (34 contracts with 102 detectors), 9 result(s) found

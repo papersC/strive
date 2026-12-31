@@ -1,0 +1,108 @@
+{
+ "n": 20,
+ "killed_unit": 16,
+ "killed_model": 14,
+ "killed_any": 20,
+ "mutants": [
+  {
+   "mutant": "skip budget check",
+   "unit": true,
+   "model": true
+  },
+  {
+   "mutant": "skip student cap",
+   "unit": true,
+   "model": true
+  },
+  {
+   "mutant": "cool-down off",
+   "unit": true,
+   "model": true
+  },
+  {
+   "mutant": "risk threshold strict",
+   "unit": true,
+   "model": true
+  },
+  {
+   "mutant": "Merkle proof ignored",
+   "unit": true,
+   "model": true
+  },
+  {
+   "mutant": "snapshot age ignored",
+   "unit": true,
+   "model": false
+  },
+  {
+   "mutant": "attester role ignored",
+   "unit": true,
+   "model": false
+  },
+  {
+   "mutant": "duplicate vote allowed",
+   "unit": true,
+   "model": true
+  },
+  {
+   "mutant": "revoked votes counted",
+   "unit": true,
+   "model": true
+  },
+  {
+   "mutant": "one approval too few",
+   "unit": true,
+   "model": true
+  },
+  {
+   "mutant": "reject keeps budget",
+   "unit": true,
+   "model": true
+  },
+  {
+   "mutant": "reject keeps cap",
+   "unit": false,
+   "model": true
+  },
+  {
+   "mutant": "reject keeps cool-down",
+   "unit": false,
+   "model": true
+  },
+  {
+   "mutant": "reject after payment",
+   "unit": false,
+   "model": true
+  },
+  {
+   "mutant": "payee read at payment",
+   "unit": true,
+   "model": false
+  },
+  {
+   "mutant": "agent may approve",
+   "unit": true,
+   "model": false
+  },
+  {
+   "mutant": "budget below committed",
+   "unit": true,
+   "model": true
+  },
+  {
+   "mutant": "pause ignored by approve",
+   "unit": false,
+   "model": true
+  },
+  {
+   "mutant": "closed case reopened",
+   "unit": true,
+   "model": false
+  },
+  {
+   "mutant": "backward transition",
+   "unit": true,
+   "model": false
+  }
+ ]
+}

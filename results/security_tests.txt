@@ -1,25 +1,33 @@
 
 
   SupportFundVault security properties
-    ✔ S1 only the agent role can request awards (2441ms)
-    ✔ S2 on-chain rule enforcement: risk and engagement thresholds (184ms)
-    ✔ S3 unregistered pseudonym rejected (142ms)
-    ✔ S4 auto-approved award disbursed to registered wallet with event trail (156ms)
-    ✔ S5 cooldown prevents duplicate/rapid awards (141ms)
-    ✔ S6 per-student cap enforced across cooldown windows (153ms)
-    ✔ S7 M-of-N approval: large award pending until 2 distinct approvers (140ms)
-    ✔ S8 programme budget cannot be exceeded (150ms)
-    ✔ S9 rejection releases reserved budget (139ms)
-    ✔ S10 emergency pause halts agent requests (104ms)
-    ✔ S11 only the student's wallet can file an appeal (156ms)
-    ✔ S12 re-entrancy during token transfer is blocked (152ms)
-    ✔ S13 policy admin cannot shrink budget below committed funds (131ms)
+    ✔ S1 only the agent role can request awards (538ms)
+    ✔ S2 on-chain rule enforcement: risk band and engagement rule (63ms)
+    ✔ S3 unregistered pseudonym rejected (49ms)
+    ✔ S4 auto-approved award disbursed to registered wallet with event trail (52ms)
+    ✔ S5 cooldown prevents duplicate/rapid awards (58ms)
+    ✔ S6 per-student cap enforced across cooldown windows (54ms)
+    ✔ S7 M-of-N approval: large award pending until 2 distinct approvers (52ms)
+    ✔ S8 programme budget cannot be exceeded (52ms)
+    ✔ S9 rejection releases reserved budget (52ms)
+    ✔ S10 emergency pause halts agent requests (43ms)
+    ✔ S11 only the student's wallet can file an appeal (49ms)
+    ✔ S12 re-entrancy during token transfer is blocked (42ms)
+    ✔ S13 policy admin cannot shrink budget below committed funds (43ms)
+    ✔ S14 fabricated risk band is rejected without a valid Merkle proof (48ms)
+    ✔ S15 stale snapshot is rejected (42ms)
+    ✔ S16 engagement attestation must come from the attester and match student, programme and threshold (77ms)
+    ✔ S17 approval of a revoked committee member no longer counts (46ms)
+    ✔ S18 wallet change after a request cannot redirect the award (51ms)
+    ✔ S19 an account holding the agent role cannot approve (43ms)
+    ✔ S20 no event or call data of a request contains the exact risk or engagement score (41ms)
 
   InterventionRegistry security properties
-    ✔ R1 only the agent can log interventions and anchor snapshots (81ms)
-    ✔ R2 agent cannot close interventions; only advisors record outcomes (84ms)
-    ✔ R3 malformed risk scores rejected (56ms)
+    ✔ R1 only the agent can log interventions and only the analyst can anchor snapshots
+    ✔ R2 agent cannot close interventions; only advisors record outcomes
+    ✔ R3 plans must reference an anchored snapshot
+    ✔ R4 exhaustive status transitions (6 x 6 states, advisor, agent and outsider) (486ms)
 
 
-  16 passing (4s)
+  24 passing (2s)
 

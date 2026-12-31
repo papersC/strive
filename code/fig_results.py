@@ -39,25 +39,4 @@ for ax,(g,t) in zip(axs,[("Gender_l","Gender"),("Age group","Age at enrolment"),
         ax.bar(x+(i-0.5)*0.38,[fa[g][v]["selection_rate"],fa[g][v]["TPR"],fa[g][v]["FPR"]],0.38,label=f"{v} (n={fa[g][v]['n']}, base={fa[g][v]['base_rate']:.2f})")
     ax.set_ylim(0,1.25); ax.set_xticks(x); ax.set_xticklabels(["Selection\nrate","TPR","FPR"]); ax.set_title(f"{t}\nDP gap={fa[g]['DP_diff']:.3f}, EO gap={fa[g]['EO_diff']:.3f}",fontsize=9.5); ax.legend(fontsize=7.5,loc="upper left")
 plt.tight_layout(); plt.savefig(F+"fig6_fairness.png",dpi=300); plt.close()
-# Fig7: gas
-b=json.load(open(R+"chain_bench_bt0.json")); o=b["ops_summary"]
-order=[("registerStudent","registerStudent"),("requestAward_autoDisburse","requestAward (auto-disburse)"),("requestAward_pending","requestAward (pending)"),
- ("approve_first","approve (1st of 2)"),("approve_final_disburse","approve (final, disburse)"),("reject","reject"),("logIntervention","logIntervention"),
- ("updateStatus","updateStatus"),("anchorRiskSnapshot","anchorRiskSnapshot"),("createProgramme","createProgramme"),("deposit","deposit")]
-fig,axs=plt.subplots(1,2,figsize=(12,4.3),gridspec_kw={"width_ratios":[1.5,1]})
-vals=[o[k]["mean"]/1000 for k,_ in order]; axs[0].barh([l for _,l in order][::-1],vals[::-1],color="#dd8452")
-for i,v in enumerate(vals[::-1]): axs[0].text(v+2,i,f"{v:.1f}k",va="center",fontsize=8)
-axs[0].set_xlabel("Gas used (thousands), mean over runs"); axs[0].set_title("(a) Gas per operation")
-bs=b["batch"]; n=[int(k) for k in bs]; axs[1].plot(n,[bs[k]["gas_per_record"]/1000 for k in bs],"o-")
-axs[1].axhline(o["logIntervention"]["mean"]/1000,ls="--",color="grey",label="single logIntervention")
-axs[1].set_xscale("log"); axs[1].set_xlabel("Batch size (records)"); axs[1].set_ylabel("Gas per record (thousands)"); axs[1].legend(); axs[1].set_title("(b) Batched intervention logging")
-plt.tight_layout(); plt.savefig(F+"fig7_gas.png",dpi=300); plt.close()
-# Fig8: latency
-fig,ax=plt.subplots(figsize=(8,3.8)); files=[("chain_bench_bt0.json","automine"),("chain_bench_bt2000.json","2 s block interval")]
-ops=["requestAward_auto","requestAward_pending","approve_final","logIntervention"]; x=np.arange(len(ops)); i=0
-for f,l in files:
-    if not os.path.exists(R+f): continue
-    L=json.load(open(R+f))["latency"]
-    ax.bar(x+(i-0.5)*0.38,[L[k]["p50"] for k in ops],0.38,yerr=[[0]*4,[L[k]["p95"]-L[k]["p50"] for k in ops]],capsize=3,label=f"{l} (median, whisker = p95)"); i+=1
-ax.set_yscale("log"); ax.set_xticks(x); ax.set_xticklabels(["requestAward\n(auto)","requestAward\n(pending)","approve\n(final)","logIntervention"]); ax.set_ylabel("Submit-to-receipt latency (ms)"); ax.legend(fontsize=8)
-plt.tight_layout(); plt.savefig(F+"fig8_latency.png",dpi=300); plt.close(); print("done")
+print("done")

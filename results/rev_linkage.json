@@ -1,0 +1,35 @@
+{
+ "submitted (exact score, type, shared pseudonym)": {
+  "pseudonyms": 293,
+  "distinct_profiles": 283,
+  "unique_share": 0.9351535836177475,
+  "median_anonymity_set": 1.0,
+  "min_anonymity_set": 1
+ },
+ "type and shared pseudonym, no score": {
+  "pseudonyms": 293,
+  "distinct_profiles": 17,
+  "unique_share": 0.006825938566552901,
+  "median_anonymity_set": 29.0,
+  "min_anonymity_set": 1
+ },
+ "revised registry (number of plans only)": {
+  "pseudonyms": 293,
+  "distinct_profiles": 3,
+  "unique_share": 0.0,
+  "median_anonymity_set": 167.0,
+  "min_anonymity_set": 62
+ },
+ "revised vault (programme and outcome)": {
+  "pseudonyms": 117,
+  "distinct_profiles": 3,
+  "unique_share": 0.0,
+  "median_anonymity_set": 51.0,
+  "min_anonymity_set": 12
+ },
+ "attribute_disclosure_P2": {
+  "n": 51,
+  "debtor_share": 1.0,
+  "cohort_debtor_share": 0.1016949152542373
+ }
+}

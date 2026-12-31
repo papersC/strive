@@ -1,0 +1,72 @@
+0.05
+  random               averted 5.35 vs risk +0.03±0.11 vs ind +0.00±0.11 reached 0.119 age 0.047 sch 0.048 rounds 1.0 rev 0.0 veto 0.00
+  risk-ranked          averted 5.32 vs risk +0.00±0.00 vs ind -0.03±0.06 reached 0.116 age 0.122 sch 0.080 rounds 1.0 rev 0.0 veto 0.00
+  independent benefit  averted 5.35 vs risk +0.03±0.06 vs ind +0.00±0.00 reached 0.117 age 0.138 sch 0.122 rounds 1.0 rev 0.0 veto 0.00
+  coordination only    averted 5.44 vs risk +0.12±0.07 vs ind +0.09±0.05 reached 0.120 age 0.130 sch 0.095 rounds 2.0 rev 0.0 veto 0.00
+  feedback only        averted 5.84 vs risk +0.52±0.07 vs ind +0.49±0.05 reached 0.109 age 0.118 sch 0.103 rounds 1.0 rev 0.0 veto 0.00
+  coordinated          averted 7.07 vs risk +1.75±0.08 vs ind +1.73±0.08 reached 0.148 age 0.156 sch 0.090 rounds 2.4 rev 0.5 veto 0.00
+  coordinated+fair     averted 6.44 vs risk +1.12±0.09 vs ind +1.09±0.09 reached 0.136 age 0.057 sch 0.057 rounds 27.5 rev 13.3 veto 8.31
+0.1
+  random               averted 10.52 vs risk -0.68±0.14 vs ind -0.76±0.14 reached 0.234 age 0.084 sch 0.065 rounds 1.0 rev 0.0 veto 0.00
+  risk-ranked          averted 11.20 vs risk +0.00±0.00 vs ind -0.07±0.07 reached 0.243 age 0.219 sch 0.169 rounds 1.0 rev 0.0 veto 0.00
+  independent benefit  averted 11.27 vs risk +0.07±0.07 vs ind +0.00±0.00 reached 0.244 age 0.224 sch 0.162 rounds 1.0 rev 0.0 veto 0.00
+  coordination only    averted 11.30 vs risk +0.10±0.09 vs ind +0.02±0.07 reached 0.245 age 0.216 sch 0.140 rounds 3.0 rev 3.5 veto 0.00
+  feedback only        averted 12.12 vs risk +0.92±0.09 vs ind +0.85±0.08 reached 0.227 age 0.214 sch 0.147 rounds 1.0 rev 0.0 veto 0.00
+  coordinated          averted 13.68 vs risk +2.48±0.11 vs ind +2.41±0.12 reached 0.275 age 0.227 sch 0.072 rounds 3.0 rev 1.9 veto 0.00
+  coordinated+fair     averted 12.72 vs risk +1.52±0.12 vs ind +1.44±0.12 reached 0.255 age 0.046 sch 0.043 rounds 36.7 rev 26.3 veto 10.47
+0.2
+  random               averted 20.04 vs risk -0.55±0.14 vs ind -0.70±0.14 reached 0.440 age 0.150 sch 0.074 rounds 1.0 rev 0.0 veto 0.00
+  risk-ranked          averted 20.59 vs risk +0.00±0.00 vs ind -0.15±0.07 reached 0.439 age 0.184 sch 0.097 rounds 1.0 rev 0.0 veto 0.00
+  independent benefit  averted 20.75 vs risk +0.15±0.07 vs ind +0.00±0.00 reached 0.440 age 0.197 sch 0.101 rounds 1.0 rev 0.0 veto 0.00
+  coordination only    averted 20.79 vs risk +0.20±0.10 vs ind +0.05±0.08 reached 0.443 age 0.200 sch 0.099 rounds 3.2 rev 2.5 veto 0.00
+  feedback only        averted 22.58 vs risk +1.99±0.10 vs ind +1.84±0.09 reached 0.396 age 0.228 sch 0.074 rounds 1.0 rev 0.0 veto 0.00
+  coordinated          averted 23.15 vs risk +2.56±0.12 vs ind +2.41±0.12 reached 0.418 age 0.202 sch 0.062 rounds 3.0 rev 2.4 veto 0.00
+  coordinated+fair     averted 22.40 vs risk +1.81±0.12 vs ind +1.66±0.12 reached 0.415 age 0.085 sch 0.038 rounds 23.2 rev 28.4 veto 5.57
+0.3
+  random               averted 23.58 vs risk -0.39±0.12 vs ind -0.37±0.12 reached 0.478 age 0.165 sch 0.087 rounds 1.0 rev 0.0 veto 0.00
+  risk-ranked          averted 23.97 vs risk +0.00±0.00 vs ind +0.01±0.06 reached 0.483 age 0.170 sch 0.085 rounds 1.0 rev 0.0 veto 0.00
+  independent benefit  averted 23.96 vs risk -0.01±0.06 vs ind +0.00±0.00 reached 0.482 age 0.176 sch 0.085 rounds 1.0 rev 0.0 veto 0.00
+  coordination only    averted 23.89 vs risk -0.08±0.09 vs ind -0.07±0.07 reached 0.481 age 0.174 sch 0.084 rounds 3.5 rev 3.5 veto 0.00
+  feedback only        averted 28.78 vs risk +4.81±0.12 vs ind +4.82±0.11 reached 0.499 age 0.201 sch 0.101 rounds 1.0 rev 0.0 veto 0.00
+  coordinated          averted 28.81 vs risk +4.84±0.13 vs ind +4.85±0.13 reached 0.506 age 0.207 sch 0.111 rounds 3.6 rev 3.9 veto 0.00
+  coordinated+fair     averted 27.51 vs risk +3.54±0.13 vs ind +3.55±0.13 reached 0.487 age 0.058 sch 0.046 rounds 31.0 rev 19.9 veto 10.92
+('eff', 0.5)
+  random               averted 5.38 vs risk -0.38±0.10 vs ind -0.41±0.10 reached 0.232 age 0.085 sch 0.065 rounds 1.0 rev 0.0 veto 0.00
+  risk-ranked          averted 5.76 vs risk +0.00±0.00 vs ind -0.03±0.05 reached 0.244 age 0.213 sch 0.163 rounds 1.0 rev 0.0 veto 0.00
+  independent benefit  averted 5.80 vs risk +0.03±0.05 vs ind +0.00±0.00 reached 0.246 age 0.222 sch 0.159 rounds 1.0 rev 0.0 veto 0.00
+  coordination only    averted 5.77 vs risk +0.01±0.06 vs ind -0.02±0.05 reached 0.244 age 0.212 sch 0.137 rounds 3.0 rev 3.5 veto 0.00
+  feedback only        averted 6.30 vs risk +0.54±0.06 vs ind +0.50±0.06 reached 0.228 age 0.211 sch 0.144 rounds 1.0 rev 0.0 veto 0.00
+  coordinated          averted 7.00 vs risk +1.23±0.09 vs ind +1.20±0.09 reached 0.273 age 0.223 sch 0.072 rounds 3.0 rev 1.9 veto 0.00
+  coordinated+fair     averted 6.55 vs risk +0.79±0.08 vs ind +0.75±0.09 reached 0.255 age 0.044 sch 0.044 rounds 36.3 rev 26.1 veto 10.37
+('eff', 2.0)
+  random               averted 19.87 vs risk -1.38±0.35 vs ind -1.49±0.36 reached 0.232 age 0.085 sch 0.065 rounds 1.0 rev 0.0 veto 0.00
+  risk-ranked          averted 21.25 vs risk +0.00±0.00 vs ind -0.11±0.19 reached 0.244 age 0.213 sch 0.163 rounds 1.0 rev 0.0 veto 0.00
+  independent benefit  averted 21.36 vs risk +0.11±0.19 vs ind +0.00±0.00 reached 0.246 age 0.222 sch 0.159 rounds 1.0 rev 0.0 veto 0.00
+  coordination only    averted 21.27 vs risk +0.02±0.21 vs ind -0.09±0.17 reached 0.244 age 0.212 sch 0.137 rounds 3.0 rev 3.5 veto 0.00
+  feedback only        averted 22.50 vs risk +1.25±0.21 vs ind +1.14±0.19 reached 0.228 age 0.211 sch 0.144 rounds 1.0 rev 0.0 veto 0.00
+  coordinated          averted 25.64 vs risk +4.40±0.30 vs ind +4.29±0.31 reached 0.273 age 0.223 sch 0.072 rounds 3.0 rev 1.9 veto 0.00
+  coordinated+fair     averted 23.94 vs risk +2.69±0.28 vs ind +2.58±0.30 reached 0.255 age 0.044 sch 0.044 rounds 36.3 rev 26.1 veto 10.37
+misspecified effects
+  random               averted 10.36 vs risk -0.51±0.24 vs ind -0.59±0.24 reached 0.232 age 0.085 sch 0.065 rounds 1.0 rev 0.0 veto 0.00
+  risk-ranked          averted 10.87 vs risk +0.00±0.00 vs ind -0.09±0.13 reached 0.244 age 0.213 sch 0.163 rounds 1.0 rev 0.0 veto 0.00
+  independent benefit  averted 10.95 vs risk +0.09±0.13 vs ind +0.00±0.00 reached 0.246 age 0.222 sch 0.159 rounds 1.0 rev 0.0 veto 0.00
+  coordination only    averted 10.87 vs risk +0.00±0.15 vs ind -0.08±0.13 reached 0.244 age 0.212 sch 0.137 rounds 3.0 rev 3.5 veto 0.00
+  feedback only        averted 12.02 vs risk +1.15±0.16 vs ind +1.06±0.14 reached 0.228 age 0.211 sch 0.144 rounds 1.0 rev 0.0 veto 0.00
+  coordinated          averted 13.66 vs risk +2.79±0.20 vs ind +2.70±0.21 reached 0.273 age 0.223 sch 0.072 rounds 3.0 rev 1.9 veto 0.00
+  coordinated+fair     averted 12.93 vs risk +2.06±0.19 vs ind +1.97±0.20 reached 0.255 age 0.044 sch 0.044 rounds 36.3 rev 26.1 veto 10.37
+Beta(4,3), independent
+  random               averted 15.97 vs risk -2.89±0.19 vs ind -3.06±0.21 reached 0.332 age 0.117 sch 0.107 rounds 1.0 rev 0.0 veto 0.00
+  risk-ranked          averted 18.86 vs risk +0.00±0.00 vs ind -0.17±0.14 reached 0.366 age 0.311 sch 0.254 rounds 1.0 rev 0.0 veto 0.00
+  independent benefit  averted 19.03 vs risk +0.17±0.14 vs ind +0.00±0.00 reached 0.372 age 0.318 sch 0.250 rounds 1.0 rev 0.0 veto 0.00
+  coordination only    averted 18.91 vs risk +0.05±0.16 vs ind -0.12±0.12 reached 0.371 age 0.316 sch 0.244 rounds 3.0 rev 3.5 veto 0.00
+  feedback only        averted 18.89 vs risk +0.03±0.13 vs ind -0.14±0.11 reached 0.318 age 0.284 sch 0.222 rounds 1.0 rev 0.0 veto 0.00
+  coordinated          averted 19.19 vs risk +0.33±0.15 vs ind +0.16±0.16 reached 0.358 age 0.285 sch 0.170 rounds 3.1 rev 2.4 veto 0.00
+  coordinated+fair     averted 18.29 vs risk -0.58±0.17 vs ind -0.74±0.19 reached 0.344 age 0.072 sch 0.057 rounds 38.8 rev 31.3 veto 11.05
+Beta(2,5), independent
+  random               averted 9.70 vs risk -1.81±0.19 vs ind -1.78±0.19 reached 0.227 age 0.096 sch 0.067 rounds 1.0 rev 0.0 veto 0.00
+  risk-ranked          averted 11.51 vs risk +0.00±0.00 vs ind +0.03±0.13 reached 0.260 age 0.230 sch 0.180 rounds 1.0 rev 0.0 veto 0.00
+  independent benefit  averted 11.48 vs risk -0.03±0.13 vs ind +0.00±0.00 reached 0.261 age 0.238 sch 0.174 rounds 1.0 rev 0.0 veto 0.00
+  coordination only    averted 11.42 vs risk -0.09±0.14 vs ind -0.06±0.12 reached 0.261 age 0.231 sch 0.151 rounds 3.0 rev 3.5 veto 0.00
+  feedback only        averted 11.72 vs risk +0.21±0.12 vs ind +0.24±0.10 reached 0.236 age 0.228 sch 0.159 rounds 1.0 rev 0.0 veto 0.00
+  coordinated          averted 11.81 vs risk +0.30±0.16 vs ind +0.33±0.20 reached 0.259 age 0.225 sch 0.084 rounds 3.0 rev 1.9 veto 0.00
+  coordinated+fair     averted 11.34 vs risk -0.16±0.18 vs ind -0.14±0.19 reached 0.249 age 0.042 sch 0.040 rounds 37.9 rev 27.2 veto 10.93

@@ -1,0 +1,11 @@
+Compiled 33 Solidity files successfully (evm target: cancun).
+
+
+  Model-based verification
+    ✔ M1 random stateful sequences agree with the reference model and keep all invariants (179194ms)
+    ✔ M2 exhaustive exploration of all short call sequences (904234ms)
+    ✔ M3 concurrent requests in one block cannot overspend a budget or double-pay (1373ms)
+
+
+  3 passing (18m)
+

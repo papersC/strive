@@ -1,6 +1,8 @@
 numpy
 pandas
+scipy
 scikit-learn
 xgboost
-lightgbm
 matplotlib
+pyreadr
+psycopg2-binary

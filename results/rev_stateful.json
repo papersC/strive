@@ -1,0 +1,43 @@
+{
+ "sequences": 200,
+ "ops_per_sequence": 200,
+ "calls": 102826,
+ "succeeded": 45496,
+ "reverted": 57330,
+ "by_op": {
+  "role": [
+   10213,
+   0
+  ],
+  "reject": [
+   3361,
+   7200
+  ],
+  "approve": [
+   5642,
+   26528
+  ],
+  "request": [
+   15722,
+   22509
+  ],
+  "wallet": [
+   1152,
+   0
+  ],
+  "pause": [
+   1199,
+   0
+  ],
+  "budget": [
+   8207,
+   1093
+  ]
+ },
+ "exhaustive": {
+  "depth": 5,
+  "alphabet": 9,
+  "paths": 59049
+ },
+ "concurrent_blocks": 40
+}
