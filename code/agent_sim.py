@@ -3,7 +3,7 @@ Produces agent decisions consumed by the on-chain benchmark (contracts/scripts/b
 Tiers and eligibility use isotonic-calibrated risk, whereas ranking uses the raw score (calibration creates ties).
 NOTE: student engagement with interventions is NOT in the dataset and is SIMULATED (seed 7) from the Beta distribution fitted
 to observed OULAD activity (rev_oulad.py) with its observed rank correlation with risk."""
-import json, hashlib, numpy as np, pandas as pd, time
+import json, hashlib, hmac, numpy as np, pandas as pd, time
 from scipy import stats
 from dataclasses import dataclass, asdict
 R="../results/"
@@ -11,6 +11,13 @@ H=json.load(open(R+"holdout_T1.json"))
 T_HIGH=0.70; T_MED=round(json.load(open(R+"rev_predict.json"))["tau_m_isotonic"],3)   # medium tier = max-F1 threshold from OOF
 ADVISOR_CAPACITY=0.10   # advisors can contact at most 10% of the cohort per cycle
 MODEL_VERSION="xgb-T1-iso-v2"
+
+# Commitments are salted: a per-record salt is derived from a secret key, hence low-entropy content cannot be guessed from the ledger.
+# The key is fixed here only for reproducibility. A deployment must use a secret random key held by the data-protection officer.
+SALT_KEY=b"demo-key-for-reproducibility-only"
+def commit(label, payload):
+    salt=hmac.new(SALT_KEY,label.encode(),hashlib.sha256).hexdigest()
+    return hashlib.sha256((salt+json.dumps(payload,sort_keys=True)).encode()).hexdigest()
 
 @dataclass
 class Plan: sid:int; risk:float; tier:str; actions:list; aid_programme:int; rationale:str
@@ -46,7 +53,7 @@ class AidCoordinatorAgent:
             if pl.aid_programme==0: continue
             eng=float(self.eng[pl.sid])        # SIMULATED engagement with the planned intervention
             out.append({"sid":pl.sid,"programme":pl.aid_programme,"riskBps":int(round(pl.risk*10000)),"engagementBps":int(round(eng*10000)),
-                        "evidence":hashlib.sha256(json.dumps(asdict(pl),sort_keys=True).encode()).hexdigest()})
+                        "evidence":commit(f"evidence|{pl.sid}|{pl.aid_programme}",asdict(pl))})
         return out
 
 t=time.perf_counter()
@@ -57,7 +64,7 @@ aid=AidCoordinatorAgent(); aid.simulate_engagement(df); reqs=aid.requests(plans)
 elapsed=(time.perf_counter()-t)*1000
 kinds={"AdvisorAlert":0,"TutoringReferral":1,"WellbeingReferral":2,"FinancialCounselling":3,"PeerMentoring":4}
 interventions=[{"sid":p.sid,"kind":kinds[a],"riskBps":int(round(p.risk*10000)),
-                "planHash":hashlib.sha256(f"{p.sid}|{a}|{p.rationale}".encode()).hexdigest()} for p in plans for a in p.actions]
+                "planHash":commit(f"plan|{p.sid}|{a}",{"sid":p.sid,"type":a,"risk":p.risk,"rationale":p.rationale})} for p in plans for a in p.actions]
 summ={"cohort":len(df),"tiers":df.tier.value_counts().to_dict(),"plans":len(plans),"interventions":len(interventions),
       "by_kind":pd.Series([a for p in plans for a in p.actions]).value_counts().to_dict(),
       "aid_requests":len(reqs),"aid_by_programme":pd.Series([r["programme"] for r in reqs]).value_counts().to_dict() if reqs else {},
